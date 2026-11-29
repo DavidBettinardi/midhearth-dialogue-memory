@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="Midhearth Dialogue Demo"
+run/main_scene="res://game/demo.tscn"
+
+[autoload]
+Settings="*res://game/settings.gd"
+Mind="*res://game/mind.gd"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=680
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
